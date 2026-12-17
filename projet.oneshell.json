@@ -1,0 +1,15 @@
+{
+  "oneshell": 1,
+  "id": "a97ddd29-2f96-44a5-a217-7f46feee8523",
+  "nom": "Web_SAS",
+  "titre": "SAS",
+  "date": null,
+  "date_a_verifier": true,
+  "type": "B - Projets/4 - Dev",
+  "categorie": "Web",
+  "entite": "2 - EVRGRN",
+  "admin": "A - Admin/2 - EVRGRN/Web_SAS",
+  "statut": null,
+  "range_le": "2026-12-12",
+  "tag": "web-sas"
+}
